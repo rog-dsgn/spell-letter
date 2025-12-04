@@ -168,7 +168,7 @@ const Game = () => {
           letters={letters}
           guessedLetters={guessedLetters}
         />
-        <Divider height={"h-2"} />
+        <Divider height={"h-16"} />
         <InputUI
           letter={letterInput}
           setLetter={setLetterInput}
